@@ -1,5 +1,5 @@
-# virtual_dj_compact_concise.py
-# Compact, concise Virtual DJ: 1/2/3 play tracks, pinch -> volume, thumbs-up -> toggle play/stop.
+# gesture-audio-controller.py
+# Compact, concise Virtual audio controller: 1/2/3 play tracks, pinch -> volume, thumbs-up -> toggle play/stop.
 # Single window: preview grid (4 top + 3 bottom) + main HUD with stable contours.
 
 import os, time, math, threading, queue, tempfile, shutil
